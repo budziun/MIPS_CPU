@@ -4,7 +4,7 @@
 		<lc:ProjectId>c4b5066f-11c3-4b32-bd46-db95ef449bca</lc:ProjectId>
 		<lc:Name>MIPS_CPU_16</lc:Name>
 		<lc:Note>MIPS ALU modelowanie</lc:Note>
-		<lc:LogicalCircuitId>fbc2bfe3-4c02-4ebd-97af-da2da66bddae</lc:LogicalCircuitId>
+		<lc:LogicalCircuitId>26b5e8e3-5255-4d7f-9b48-f6a91941f6fc</lc:LogicalCircuitId>
 	</lc:Project>
 	<lc:LogicalCircuit>
 		<lc:LogicalCircuitId>7c3428a6-f6c8-45ec-960e-1492f1e0b7c6</lc:LogicalCircuitId>
@@ -97,6 +97,20 @@ funkcje:
 And,Or,Nor,+,-
 Less {Slt}</lc:Note>
 		<lc:Category>1-bit ALU</lc:Category>
+	</lc:LogicalCircuit>
+	<lc:LogicalCircuit>
+		<lc:LogicalCircuitId>4b09483f-e502-4e09-8fc0-3524515e727c</lc:LogicalCircuitId>
+		<lc:Name>Overflow wersja 1</lc:Name>
+		<lc:Notation>Ovf v1</lc:Notation>
+		<lc:Note>Overflow wersja 1</lc:Note>
+		<lc:Category>Funkcje 1-bitowego ALU</lc:Category>
+	</lc:LogicalCircuit>
+	<lc:LogicalCircuit>
+		<lc:LogicalCircuitId>26b5e8e3-5255-4d7f-9b48-f6a91941f6fc</lc:LogicalCircuitId>
+		<lc:Name>Overflow wersja 2</lc:Name>
+		<lc:Notation>Ovf v2</lc:Notation>
+		<lc:Note>Overflow 2 bit uklad przepelninienia detekcji</lc:Note>
+		<lc:Category>Funkcje 1-bitowego ALU</lc:Category>
 	</lc:LogicalCircuit>
 	<lc:Pin>
 		<lc:PinId>c14fe87a-9571-4404-bb46-5e43797b0390</lc:PinId>
